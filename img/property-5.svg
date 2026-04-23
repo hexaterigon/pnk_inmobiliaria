@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Cabaña rural">
+  <rect width="1200" height="800" fill="#c7f9cc"/>
+  <rect y="570" width="1200" height="230" fill="#588157"/>
+  <polygon points="300,420 600,220 900,420" fill="#6f4e37"/>
+  <rect x="360" y="420" width="480" height="220" fill="#ddb892" stroke="#9c6644" stroke-width="8"/>
+  <rect x="560" y="500" width="80" height="140" fill="#7f5539"/>
+  <rect x="430" y="490" width="90" height="90" fill="#bde0fe"/>
+  <rect x="680" y="490" width="90" height="90" fill="#bde0fe"/>
+  <text x="600" y="748" text-anchor="middle" font-family="Arial,sans-serif" font-size="52" font-weight="700" fill="#0F172A">Cabaña Rural con Patio</text>
+</svg>

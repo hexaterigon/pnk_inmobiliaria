@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Propietario | PENKA Inmobiliaria</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand logo-container d-flex align-items-center" href="index.html">
+                <img src="img/logo.svg" alt="PENKA Inmobiliaria" class="logo-nav">
+                <div class="ms-2 d-flex flex-column justify-content-center logo-text-container">
+                    <span class="logo-text-main fw-bold text-primary">PENKA</span>
+                    <span class="logo-text-sub text-secondary">INMOBILIARIA</span>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Registrarse</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="registro-usuarios.html">Como Usuario Comprador/Arrendatario</a></li>
+                            <li><a class="dropdown-item" href="registro-propietario.html">Como Propietario</a></li>
+                            <li><a class="dropdown-item" href="registro-gestor.html">Como Gestor Inmobiliario Free</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="login.html" class="btn btn-primary fw-bold">Iniciar Sesión</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5 flex-grow-1">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="card shadow-lg border-0 rounded-4">
+                    <div class="card-body p-5">
+                        <h2 class="text-center fw-bold text-primary mb-4">Registro de Propietario</h2>
+
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Rut</label>
+                                <input type="text" class="form-control" placeholder="Ej: 12345678-9">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Nombre Completo</label>
+                                <input type="text" class="form-control">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Fecha de Nacimiento</label>
+                                <input type="date" class="form-control">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Sexo</label>
+                                <select class="form-select">
+                                    <option value="">Seleccione...</option>
+                                    <option>Femenino</option>
+                                    <option>Masculino</option>
+                                    <option>Otro</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Teléfono Móvil</label>
+                                <input type="tel" class="form-control">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-primary">N° de la propiedad según Bienes Raíces</label>
+                                <input type="text" class="form-control border-primary">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Correo Electrónico</label>
+                                <input type="email" class="form-control">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Contraseña</label>
+                                <input type="password" class="form-control">
+                            </div>
+                        </div>
+
+                        <a href="login.html" class="btn btn-warning btn-lg w-100 fw-bold mt-5 py-3 text-white">Registrarme como PROPIETARIO</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-primary text-white py-4 mt-auto">
+        <div class="container text-center">
+            <h5 class="fw-bold mb-2">PENKA <span class="text-secondary logo-text-sub">INMOBILIARIA</span></h5>
+            <p class="small text-white-50">Región de Coquimbo, Chile. Todos los derechos reservados &copy; 2026.</p>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

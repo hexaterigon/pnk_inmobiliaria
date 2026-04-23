@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Departamento céntrico">
+  <rect width="1200" height="800" fill="#e0e7ff"/>
+  <rect y="620" width="1200" height="180" fill="#94a3b8"/>
+  <rect x="330" y="130" width="540" height="490" rx="10" fill="#f8fafc" stroke="#64748b" stroke-width="8"/>
+  <g fill="#cbd5e1">
+    <rect x="380" y="190" width="90" height="70"/><rect x="520" y="190" width="90" height="70"/><rect x="660" y="190" width="90" height="70"/>
+    <rect x="380" y="300" width="90" height="70"/><rect x="520" y="300" width="90" height="70"/><rect x="660" y="300" width="90" height="70"/>
+    <rect x="380" y="410" width="90" height="70"/><rect x="520" y="410" width="90" height="70"/><rect x="660" y="410" width="90" height="70"/>
+  </g>
+  <rect x="535" y="510" width="130" height="110" fill="#475569"/>
+  <text x="600" y="748" text-anchor="middle" font-family="Arial,sans-serif" font-size="52" font-weight="700" fill="#0F172A">Depto Céntrico Remodelado</text>
+</svg>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PENKA Inmobiliaria | Tu Hogar en la Región de Coquimbo</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap-icons-local.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-light d-flex flex-column min-vh-100">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand logo-container d-flex align-items-center" href="index.html">
+                <img src="img/logo.svg" alt="PENKA Inmobiliaria" class="logo-nav">
+                <div class="ms-2 d-flex flex-column justify-content-center logo-text-container">
+                    <span class="logo-text-main fw-bold text-primary">PENKA</span>
+                    <span class="logo-text-sub text-secondary">INMOBILIARIA</span>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarReg" role="button" data-bs-toggle="dropdown">
+                            Registrarse
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="registro-usuarios.html">Como Usuario Comprador/Arrendatario</a></li>
+                            <li><a class="dropdown-item" href="registro-propietario.html">Como Propietario</a></li>
+                            <li><a class="dropdown-item" href="registro-gestor.html">Como Gestor Inmobiliario Free</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="login.html" class="btn btn-primary fw-bold">Iniciar Sesión</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO CON BUSCADOR -->
+    <header class="hero-section text-center py-5 d-flex align-items-center hero-section-bg">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">Encuentra tu próximo hogar en la Región de Coquimbo</h1>
+            <p class="lead mb-5">Descubre las mejores propiedades en La Serena, Coquimbo, Ovalle y el Valle del Elqui.</p>
+
+            <div class="card shadow-lg border-0 rounded-4 mx-auto max-w-900">
+                <div class="card-body p-4 bg-white text-dark text-start">
+                    <ul class="nav nav-pills mb-4" id="pills-tab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active rounded-pill px-4 fw-bold" data-bs-toggle="pill" data-bs-target="#pills-comprar" type="button">Comprar</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link rounded-pill px-4 fw-bold" data-bs-toggle="pill" data-bs-target="#pills-arrendar" type="button">Arrendar</button>
+                        </li>
+                    </ul>
+
+                    <div class="row g-3 align-items-end">
+                        <div class="col-md-3">
+                            <label class="form-label fw-bold">Tipo de Propiedad</label>
+                            <select class="form-select">
+                                <option value="">Todos</option>
+                                <option>Casa</option>
+                                <option>Departamento</option>
+                                <option>Terreno</option>
+                            </select>
+                        </div>
+                        <div class="col-md-3">
+                            <label class="form-label fw-bold">Comuna</label>
+                            <select class="form-select">
+                                <option value="">Todas</option>
+                                <option>La Serena</option>
+                                <option>Coquimbo</option>
+                                <option>Ovalle</option>
+                                <option>Vicuña</option>
+                            </select>
+                        </div>
+                        <div class="col-md-3">
+                            <label class="form-label fw-bold">Provincia</label>
+                            <select class="form-select">
+                                <option value="">Todas</option>
+                                <option>Elqui</option>
+                                <option>Limarí</option>
+                                <option>Choapa</option>
+                            </select>
+                        </div>
+                        <div class="col-md-3">
+                            <label class="form-label fw-bold">Sector</label>
+                            <select class="form-select">
+                                <option value="">Cualquiera</option>
+                                <option>Centro</option>
+                                <option>Costero</option>
+                                <option>Rural</option>
+                                <option>Residencial</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <a href="propiedad-detalle.html" class="btn btn-warning w-100 fw-bold py-2">Buscar Propiedades</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- PROPIEDADES DESTACADAS -->
+    <section id="destacadas" class="container py-5 my-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold text-primary">Propiedades Destacadas</h2>
+            <p class="text-muted">Oportunidades exclusivas en la región</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Propiedad 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 card-hover property-card">
+                    <a href="propiedad-detalle.html" class="text-decoration-none text-reset d-block">
+                        <div class="position-relative">
+                            <img src="img/property-1.svg" class="card-img-custom" alt="Departamento">
+                            <span class="badge bg-primary position-absolute top-0 end-0 m-3 p-2 fs-6">Venta</span>
+                        </div>
+                        <div class="card-body">
+                            <h4 class="text-primary fw-bold mb-1">UF 4.500</h4>
+                            <h5 class="card-title fw-bold">Moderno Depto. Vista al Mar</h5>
+                            <p class="text-muted small mb-3"><i class="bi bi-geo-alt-fill text-secondary me-1"></i>Av. del Mar, Coquimbo</p>
+                            <div class="d-flex justify-content-between property-meta">
+                                <span class="property-meta-item"><i class="bi bi-door-open icon-inline"></i>3 Hab.</span>
+                                <span class="property-meta-item"><i class="bi bi-droplet icon-inline"></i>2 Baños</span>
+                                <span class="property-meta-item"><i class="bi bi-aspect-ratio icon-inline"></i>95 m²</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Propiedad 2 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 card-hover property-card">
+                    <a href="propiedad-detalle.html" class="text-decoration-none text-reset d-block">
+                        <div class="position-relative">
+                            <img src="img/property-2.svg" class="card-img-custom" alt="Casa">
+                            <span class="badge bg-primary position-absolute top-0 end-0 m-3 p-2 fs-6">Venta</span>
+                        </div>
+                        <div class="card-body">
+                            <h4 class="text-primary fw-bold mb-1">UF 7.200</h4>
+                            <h5 class="card-title fw-bold">Parcela de Agrado con Casa</h5>
+                            <p class="text-muted small mb-3"><i class="bi bi-geo-alt-fill text-secondary me-1"></i>Pisco Elqui, Vicuña</p>
+                            <div class="d-flex justify-content-between property-meta">
+                                <span class="property-meta-item"><i class="bi bi-door-open icon-inline"></i>4 Hab.</span>
+                                <span class="property-meta-item"><i class="bi bi-droplet icon-inline"></i>3 Baños</span>
+                                <span class="property-meta-item"><i class="bi bi-aspect-ratio icon-inline"></i>5000 m²</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Propiedad 3 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 card-hover property-card">
+                    <a href="propiedad-detalle.html" class="text-decoration-none text-reset d-block">
+                        <div class="position-relative">
+                            <img src="img/property-3.svg" class="card-img-custom" alt="Casa Condominio">
+                            <span class="badge bg-warning position-absolute top-0 end-0 m-3 p-2 fs-6 text-white">Arriendo</span>
+                        </div>
+                        <div class="card-body">
+                            <h4 class="text-primary fw-bold mb-1">$650.000 / mes</h4>
+                            <h5 class="card-title fw-bold">Casa en Condominio San Joaquín</h5>
+                            <p class="text-muted small mb-3"><i class="bi bi-geo-alt-fill text-secondary me-1"></i>San Joaquín, La Serena</p>
+                            <div class="d-flex justify-content-between property-meta">
+                                <span class="property-meta-item"><i class="bi bi-door-open icon-inline"></i>3 Hab.</span>
+                                <span class="property-meta-item"><i class="bi bi-droplet icon-inline"></i>2 Baños</span>
+                                <span class="property-meta-item"><i class="bi bi-aspect-ratio icon-inline"></i>120 m²</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-primary text-white py-4 mt-auto">
+        <div class="container text-center">
+            <h5 class="fw-bold mb-2">PENKA <span class="text-secondary logo-text-sub">INMOBILIARIA</span></h5>
+            <p class="small mb-2">
+                <a href="registro-propietario.html" class="text-white me-3">Registro Propietario</a>
+                <a href="registro-gestor.html" class="text-white me-3">Registro Gestor</a>
+                <a href="login.html" class="text-white">Panel Admin</a>
+            </p>
+            <p class="small text-white-50">Región de Coquimbo, Chile. Todos los derechos reservados &copy; 2026.</p>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

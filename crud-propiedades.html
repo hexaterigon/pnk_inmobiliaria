@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Propiedades | PENKA Inmobiliaria</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-light bg-white sticky-top shadow-sm py-3 mb-5">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a class="navbar-brand logo-container d-flex align-items-center" href="dashboard.html">
+                <img src="img/logo.svg" alt="PENKA Inmobiliaria" class="logo-nav">
+                <div class="ms-2 d-flex flex-column justify-content-center logo-text-container">
+                    <span class="logo-text-main fw-bold text-primary">PENKA</span>
+                    <span class="logo-text-sub text-secondary">INMOBILIARIA</span>
+                </div>
+            </a>
+            <div class="d-flex align-items-center gap-2">
+                <a href="dashboard.html" class="btn btn-outline-primary btn-sm">Volver al Dashboard</a>
+                <a href="index.html" class="btn btn-outline-danger btn-sm">Cerrar Sesión</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mb-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="fw-bold text-primary mb-0">Gestión de Propiedades</h2>
+            <a href="crear-propiedad.html" class="btn btn-primary btn-sm">+ Nueva Propiedad</a>
+        </div>
+
+        <div class="card shadow border-0">
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-hover table-striped mb-0 align-middle">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Código</th>
+                                <th>Tipo</th>
+                                <th>Ubicación</th>
+                                <th>Precio CLP</th>
+                                <th>Precio UF</th>
+                                <th class="text-center">Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#P001</td>
+                                <td>Departamento</td>
+                                <td>Av. del Mar, Coquimbo</td>
+                                <td>$160.000.000</td>
+                                <td>4.500 UF</td>
+                                <td class="text-center">
+                                    <a href="editar-propiedad.html" class="btn btn-sm btn-warning me-1">Editar</a>
+                                    <button class="btn btn-sm btn-danger">Eliminar</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#P002</td>
+                                <td>Casa</td>
+                                <td>Pisco Elqui, Vicuña</td>
+                                <td>$260.000.000</td>
+                                <td>7.200 UF</td>
+                                <td class="text-center">
+                                    <a href="editar-propiedad.html" class="btn btn-sm btn-warning me-1">Editar</a>
+                                    <button class="btn btn-sm btn-danger">Eliminar</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#P003</td>
+                                <td>Casa</td>
+                                <td>San Joaquín, La Serena</td>
+                                <td>$650.000</td>
+                                <td>18 UF</td>
+                                <td class="text-center">
+                                    <a href="editar-propiedad.html" class="btn btn-sm btn-warning me-1">Editar</a>
+                                    <button class="btn btn-sm btn-danger">Eliminar</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

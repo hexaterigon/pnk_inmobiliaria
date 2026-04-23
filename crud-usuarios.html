@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Usuarios | PENKA Inmobiliaria</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-light bg-white sticky-top shadow-sm py-3 mb-5">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a class="navbar-brand logo-container d-flex align-items-center" href="dashboard.html">
+                <img src="img/logo.svg" alt="PENKA Inmobiliaria" class="logo-nav">
+                <div class="ms-2 d-flex flex-column justify-content-center logo-text-container">
+                    <span class="logo-text-main fw-bold text-primary">PENKA</span>
+                    <span class="logo-text-sub text-secondary">INMOBILIARIA</span>
+                </div>
+            </a>
+            <div class="d-flex align-items-center gap-2">
+                <a href="dashboard.html" class="btn btn-outline-primary btn-sm">Volver al Dashboard</a>
+                <a href="index.html" class="btn btn-outline-danger btn-sm">Cerrar Sesión</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mb-5">
+        <h2 class="fw-bold text-primary mb-4">Gestión de Usuarios</h2>
+
+        <div class="card shadow border-0">
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-hover table-striped mb-0 align-middle">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>RUT</th>
+                                <th>Nombre Completo</th>
+                                <th>Rol</th>
+                                <th>PENK_ID</th>
+                                <th>Estado</th>
+                                <th class="text-center">Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>11.111.111-1</td>
+                                <td>Administrador PENKA</td>
+                                <td>Administrador</td>
+                                <td>-</td>
+                                <td><span class="badge bg-success">Activo</span></td>
+                                <td class="text-center"><span class="text-muted small">No editable</span></td>
+                            </tr>
+                            <tr>
+                                <td>12.345.678-9</td>
+                                <td>María González</td>
+                                <td>Propietaria</td>
+                                <td>-</td>
+                                <td><span class="badge bg-success">Activo</span></td>
+                                <td class="text-center">
+                                    <button class="btn btn-sm btn-danger">Dar de baja</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>9.876.543-2</td>
+                                <td>Carlos Rojas</td>
+                                <td>Corredor Inmobiliario</td>
+                                <td>-</td>
+                                <td><span class="badge bg-warning text-dark">Pendiente</span></td>
+                                <td class="text-center">
+                                    <button class="btn btn-sm btn-success me-1">Habilitar</button>
+                                    <button class="btn btn-sm btn-danger">Rechazar</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>15.222.333-4</td>
+                                <td>Juan Pérez</td>
+                                <td>Corredor Inmobiliario</td>
+                                <td>PENK-001</td>
+                                <td><span class="badge bg-success">Activo</span></td>
+                                <td class="text-center">
+                                    <button class="btn btn-sm btn-danger">Dar de baja</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>8.111.222-3</td>
+                                <td>Ana Martínez</td>
+                                <td>Propietaria</td>
+                                <td>-</td>
+                                <td><span class="badge bg-danger">Inactivo</span></td>
+                                <td class="text-center">
+                                    <button class="btn btn-sm btn-success">Habilitar</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

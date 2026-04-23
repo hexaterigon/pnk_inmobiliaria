@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Local comercial">
+  <rect width="1200" height="800" fill="#d9f99d"/>
+  <rect y="610" width="1200" height="190" fill="#4d7c0f"/>
+  <rect x="220" y="240" width="760" height="370" rx="12" fill="#fefce8" stroke="#a3a3a3" stroke-width="8"/>
+  <rect x="260" y="300" width="680" height="190" fill="#bfdbfe"/>
+  <rect x="520" y="520" width="160" height="90" fill="#713f12"/>
+  <rect x="300" y="220" width="600" height="70" rx="10" fill="#0F172A"/>
+  <text x="600" y="268" text-anchor="middle" font-family="Arial,sans-serif" font-size="40" font-weight="700" fill="#ffffff">LOCAL COMERCIAL</text>
+  <text x="600" y="748" text-anchor="middle" font-family="Arial,sans-serif" font-size="52" font-weight="700" fill="#0F172A">Local Comercial Esquina</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Parcela con vista">
+  <rect width="1200" height="800" fill="#bae6fd"/>
+  <polygon points="0,520 220,360 440,520" fill="#86efac"/>
+  <polygon points="320,520 620,300 920,520" fill="#4ade80"/>
+  <polygon points="760,520 980,380 1200,520" fill="#22c55e"/>
+  <rect y="520" width="1200" height="280" fill="#65a30d"/>
+  <rect x="420" y="420" width="360" height="180" fill="#fef3c7" stroke="#d4a017" stroke-width="8"/>
+  <polygon points="390,420 600,300 810,420" fill="#92400e"/>
+  <rect x="570" y="500" width="60" height="100" fill="#78350f"/>
+  <text x="600" y="748" text-anchor="middle" font-family="Arial,sans-serif" font-size="52" font-weight="700" fill="#0F172A">Parcela con Vista Panorámica</text>
+</svg>

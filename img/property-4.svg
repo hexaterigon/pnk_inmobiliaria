@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Townhouse moderno">
+  <rect width="1200" height="800" fill="#dbeafe"/>
+  <rect y="590" width="1200" height="210" fill="#84a98c"/>
+  <rect x="190" y="260" width="820" height="330" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="8"/>
+  <rect x="220" y="300" width="240" height="220" fill="#e2e8f0"/>
+  <rect x="500" y="300" width="200" height="220" fill="#e2e8f0"/>
+  <rect x="740" y="300" width="240" height="220" fill="#e2e8f0"/>
+  <rect x="540" y="460" width="120" height="130" fill="#64748b"/>
+  <text x="600" y="748" text-anchor="middle" font-family="Arial,sans-serif" font-size="52" font-weight="700" fill="#0F172A">Townhouse Moderno</text>
+</svg>

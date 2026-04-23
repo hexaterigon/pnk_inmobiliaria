@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publicar Propiedad | PENKA Inmobiliaria</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-light bg-white sticky-top shadow-sm py-3 mb-4">
+        <div class="container d-flex justify-content-between">
+            <a class="navbar-brand logo-container d-flex align-items-center" href="dashboard.html">
+                <img src="img/logo.svg" alt="PENKA Inmobiliaria" class="logo-nav">
+                <div class="ms-2 d-flex flex-column justify-content-center logo-text-container">
+                    <span class="logo-text-main fw-bold text-primary">PENKA</span>
+                    <span class="logo-text-sub text-secondary">INMOBILIARIA</span>
+                </div>
+            </a>
+            <a href="crud-propiedades.html" class="btn btn-outline-secondary btn-sm">Cancelar y Volver</a>
+        </div>
+    </nav>
+
+    <main class="container mb-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="card shadow-sm border-0 rounded-4">
+                    <div class="card-body p-4 p-md-5">
+                        <div class="text-center mb-5">
+                            <h2 class="fw-bold text-primary">Publicar Nueva Propiedad</h2>
+                            <p class="text-muted">Completa todos los detalles para listar tu inmueble.</p>
+                        </div>
+
+                        <!-- 1. INFORMACIÓN PRINCIPAL -->
+                        <h5 class="text-primary fw-bold mb-3 border-bottom pb-2">1. Información Principal</h5>
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Título de la Publicación</label>
+                                <input type="text" class="form-control" placeholder="Ej: Hermosa Casa en El Milagro">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Tipo de Inmueble</label>
+                                <select class="form-select">
+                                    <option value="">Seleccione...</option>
+                                    <option>Casa</option>
+                                    <option>Departamento</option>
+                                    <option>Terreno</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-bold">Descripción Detallada</label>
+                                <textarea class="form-control" rows="4" placeholder="Describe las características principales..."></textarea>
+                            </div>
+                        </div>
+
+                        <!-- 2. CARACTERÍSTICAS -->
+                        <h5 class="text-primary fw-bold mb-3 border-bottom pb-2">2. Características de la Propiedad</h5>
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold">Dormitorios</label>
+                                <input type="number" class="form-control" min="0" max="15">
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold">Baños</label>
+                                <input type="number" class="form-control" min="0" max="10">
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold">Área Total del Terreno</label>
+                                <div class="input-group">
+                                    <input type="number" class="form-control" min="1">
+                                    <span class="input-group-text">m²</span>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold">Área Construida</label>
+                                <div class="input-group">
+                                    <input type="number" class="form-control" min="0">
+                                    <span class="input-group-text">m²</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3. VALOR -->
+                        <h5 class="text-primary fw-bold mb-3 border-bottom pb-2">3. Valor y Operación</h5>
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold">Tipo de Operación</label>
+                                <select class="form-select">
+                                    <option value="">Seleccione...</option>
+                                    <option>Venta</option>
+                                    <option>Arriendo</option>
+                                </select>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold">Precio en Pesos (CLP)</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">$</span>
+                                    <input type="number" class="form-control" min="1">
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold">Precio en UF</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">UF</span>
+                                    <input type="number" class="form-control" step="0.01" min="1">
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold">Fecha de Publicación</label>
+                                <input type="date" class="form-control">
+                            </div>
+                            <div class="col-md-8">
+                                <label class="form-label fw-bold">Opción de Solicitar una Visita</label>
+                                <select class="form-select">
+                                    <option>Sí, habilitar solicitud de visita</option>
+                                    <option>No habilitar por ahora</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- 4. CARACTERÍSTICAS ADICIONALES -->
+                        <h5 class="text-primary fw-bold mb-3 border-bottom pb-2">4. Características Adicionales</h5>
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-3"><div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Bodega</label></div></div>
+                            <div class="col-md-3"><div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Estacionamiento</label></div></div>
+                            <div class="col-md-3"><div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Logia</label></div></div>
+                            <div class="col-md-3"><div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Cocina amoblada</label></div></div>
+                            <div class="col-md-3"><div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Antejardín</label></div></div>
+                            <div class="col-md-3"><div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Patio trasero</label></div></div>
+                            <div class="col-md-3"><div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Piscina</label></div></div>
+                        </div>
+
+                        <!-- 5. MULTIMEDIA Y UBICACIÓN -->
+                        <h5 class="text-primary fw-bold mb-3 border-bottom pb-2">5. Multimedia y Ubicación</h5>
+                        <div class="row g-3 mb-5">
+                            <div class="col-12">
+                                <label class="form-label fw-bold">Fotografías (1 a 10)</label>
+                                <input class="form-control" type="file" accept="image/*" multiple>
+                                <div class="form-text">Puedes subir entre 1 y 10 fotografías de la propiedad.</div>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-bold">Ubicación (Google Maps URL)</label>
+                                <input type="url" class="form-control" placeholder="https://maps.google.com/...">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-bold">Ubicación textual (Comuna, Sector)</label>
+                                <input type="text" class="form-control" placeholder="Ej: La Serena, El Milagro">
+                            </div>
+                        </div>
+
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-end border-top pt-4">
+                            <a href="crud-propiedades.html" class="btn btn-light me-md-2">Cancelar</a>
+                            <a href="crud-propiedades.html" class="btn btn-primary px-5 fw-bold">Publicar Inmueble</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

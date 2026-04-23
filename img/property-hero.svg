@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Portada PNK Inmobiliaria">
+  <defs>
+    <linearGradient id="hsky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#87ceeb"/>
+      <stop offset="100%" stop-color="#d9f0ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#hsky)"/>
+  <rect y="620" width="1600" height="280" fill="#6b9a73"/>
+  <polygon points="0,640 180,500 360,640" fill="#76976f"/>
+  <polygon points="300,640 530,460 760,640" fill="#5c8366"/>
+  <polygon points="680,640 950,430 1220,640" fill="#4f7d5f"/>
+  <polygon points="1060,640 1330,490 1600,640" fill="#6a8f69"/>
+  <rect x="540" y="380" width="520" height="240" fill="#f8fafc" stroke="#cbd5e1" stroke-width="8"/>
+  <polygon points="500,380 800,220 1100,380" fill="#8b5e3c"/>
+  <rect x="770" y="500" width="80" height="120" fill="#8b5e3c"/>
+</svg>

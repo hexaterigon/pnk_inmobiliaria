@@ -1,0 +1,365 @@
+/* ==========================================================================
+   VARIABLES GLOBALES (Triada armonica profesional)
+   ========================================================================== */
+:root {
+    /* Primario: Slate 900 */
+    --color-primary: #0F172A;
+    --color-primary-hover: #1E293B;
+
+    /* Acento de CTA/Botones: Dorado-Ambar */
+    --color-accent: #D4A017;
+    --color-accent-hover: #B9830B;
+
+    /* Secundario: Verde Esmeralda */
+    --color-secondary: #2E8B57;
+    --color-secondary-hover: #1F6F46;
+
+    /* Colores de soporte */
+    --color-on-dark: #FFFFFF;
+    --color-on-accent: #FFFFFF;
+
+    /* Variables de Bootstrap overrides */
+    --bs-primary: var(--color-primary);
+    --bs-secondary: var(--color-secondary);
+    --bs-warning: var(--color-accent);
+    --surface-0: #f8fafc;
+    --surface-1: #ffffff;
+    --surface-border: #e2e8f0;
+    --text-muted-strong: #475569;
+}
+
+body {
+    background-color: var(--surface-0) !important;
+    color: #0f172a;
+    line-height: 1.55;
+    letter-spacing: 0.01em;
+}
+h1, h2, h3, h4, h5, h6 {
+    letter-spacing: -0.015em;
+}
+p {
+    color: var(--text-muted-strong);
+}
+
+/* ==========================================================================
+   BOOTSTRAP OVERRIDES
+   ========================================================================== */
+
+/* Botones Primary */
+.btn-primary {
+    background-color: var(--color-primary) !important;
+    border-color: var(--color-primary) !important;
+    color: var(--color-on-dark) !important;
+    transition: all 0.3s ease !important;
+}
+.btn-primary:hover {
+    background-color: var(--color-primary-hover) !important;
+    border-color: var(--color-primary-hover) !important;
+    color: var(--color-on-dark) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(15, 23, 42, 0.3) !important;
+}
+
+/* Textos */
+.text-primary {
+    color: var(--color-primary) !important;
+}
+.text-warning {
+    color: var(--color-accent) !important;
+}
+.text-secondary {
+    color: var(--color-secondary) !important;
+}
+
+/* Botones Warning (Naranja/Dorado) */
+.btn-warning {
+    background-color: var(--color-accent) !important;
+    border-color: var(--color-accent) !important;
+    color: var(--color-on-accent) !important;
+    transition: all 0.3s ease !important;
+}
+.btn-warning:hover {
+    background-color: var(--color-accent-hover) !important;
+    border-color: var(--color-accent-hover) !important;
+    color: var(--color-on-dark) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(245, 158, 11, 0.4) !important;
+}
+
+/* Fondos */
+.bg-primary {
+    background-color: var(--color-primary) !important;
+}
+
+/* Botones secundarios en verde esmeralda */
+.btn-secondary {
+    background-color: var(--color-secondary) !important;
+    border-color: var(--color-secondary) !important;
+    color: var(--color-on-dark) !important;
+}
+.btn-secondary:hover {
+    background-color: var(--color-secondary-hover) !important;
+    border-color: var(--color-secondary-hover) !important;
+    color: var(--color-on-dark) !important;
+}
+
+/* Navbar con primario Slate 900 y acentos ambar */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+    background-color: #FFFFFF !important;
+    box-shadow: var(--bs-box-shadow-sm) !important;
+    border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+}
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .navbar-text {
+    color: var(--color-primary) !important;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link:focus,
+.navbar .navbar-brand:hover {
+    color: var(--color-accent) !important;
+}
+.navbar .navbar-toggler {
+    border-color: rgba(15, 23, 42, 0.25) !important;
+}
+
+/* Tabs y pills alineados a paleta */
+.nav-pills .nav-link {
+    color: var(--color-primary) !important;
+    font-weight: 600;
+}
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+    background-color: var(--color-primary) !important;
+    color: var(--color-on-dark) !important;
+}
+
+/* ==========================================================================
+   UTILIDADES PERSONALIZADAS COMPLEMENTARIAS
+   ========================================================================== */
+
+/* Ajuste del Hero Section */
+.hero-section {
+    position: relative;
+    background-attachment: fixed;
+}
+.hero-section h1,
+.hero-section .lead {
+    color: #F8FAFC !important;
+    text-shadow: 0 2px 10px rgba(15, 23, 42, 0.45);
+}
+.hero-section .lead {
+    color: #E2E8F0 !important;
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Ojo de Contraseña para Auth */
+.password-container {
+    position: relative;
+}
+.password-container input {
+    padding-right: 40px !important;
+}
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    z-index: 10;
+    color: #64748b;
+}
+.toggle-password:hover {
+    color: var(--color-primary);
+}
+
+/* Animación premium para las tarjetas */
+.card-hover { 
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.card-hover:hover { 
+    transform: translateY(-6px);
+    border-color: #f1f5f9 !important;
+    box-shadow: 0 18px 30px rgba(15, 23, 42, 0.12) !important;
+}
+
+/* Iconografia profesional (estilo portales inmobiliarios) */
+.icon-inline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.1rem;
+    color: #64748b;
+}
+.property-meta {
+    border-top: 1px solid #e5e7eb;
+    padding-top: 0.85rem;
+}
+.property-meta-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.85rem;
+    color: #475569;
+}
+.property-meta-item i {
+    color: #64748b;
+}
+.property-card {
+    border: 1px solid var(--surface-border) !important;
+    border-radius: 14px !important;
+    overflow: hidden;
+    background-color: var(--surface-1);
+}
+.property-card .badge {
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+.property-card .card-title {
+    min-height: 2.8rem;
+    font-size: 1.08rem;
+    line-height: 1.35;
+}
+.property-card .card-body {
+    padding: 1.2rem 1.2rem 1rem 1.2rem;
+}
+.dashboard-feature-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 999px;
+    margin: 0 auto 1rem auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    color: var(--color-primary);
+    font-size: 1.9rem;
+}
+
+/* Acentos más limpios y menos saturados */
+.badge.bg-primary {
+    background-color: var(--color-primary) !important;
+}
+.badge.bg-warning {
+    background-color: var(--color-accent) !important;
+    color: var(--color-on-dark) !important;
+}
+.dashboard-panel-card {
+    border-radius: 16px !important;
+    border: 1px solid var(--surface-border) !important;
+    padding: 0.4rem;
+}
+
+/* Footer con acento ambar para marca secundaria */
+footer .text-secondary.logo-text-sub {
+    color: var(--color-accent) !important;
+}
+
+.max-w-450 .card-body,
+.col-md-6 .card-body {
+    background-color: var(--surface-1);
+}
+.max-w-450 .card-body {
+    padding: 2.25rem 2rem !important;
+}
+.form-control,
+.form-select {
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    min-height: 46px;
+    padding: 0.7rem 0.9rem;
+    font-size: 0.98rem;
+}
+.form-control:focus,
+.form-select:focus {
+    border-color: #94a3b8;
+    box-shadow: 0 0 0 0.2rem rgba(15, 23, 42, 0.08);
+}
+
+/* Afinado responsive para no saturar texto en móvil */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: clamp(2rem, 6.4vw, 2.6rem);
+        line-height: 1.15;
+    }
+    .hero-section .lead {
+        font-size: 1.05rem;
+        line-height: 1.45;
+    }
+    .dashboard-panel-card .card-body {
+        padding: 1.7rem 1.35rem !important;
+    }
+}
+
+/* Estilos para integrar el logo con fondo blanco */
+.logo-nav {
+    height: 65px;
+    width: auto;
+    mix-blend-mode: multiply;
+    display: block;
+    padding: 5px;          
+}
+
+.logo-container {
+    background: transparent !important; 
+    display: flex;
+    align-items: center;
+}
+
+/* Clases utilitarias extraidas del HTML (Sumativa I) */
+.logo-text-container {
+    line-height: 1.1;
+}
+.logo-text-main {
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+}
+.logo-text-sub {
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+.rounded-15 {
+    border-radius: 15px;
+}
+.max-w-900 {
+    max-width: 900px;
+}
+.max-w-450 {
+    width: 100%;
+    max-width: 450px;
+}
+.rounded-10 {
+    border-radius: 10px;
+}
+.card-img-custom {
+    height: 250px;
+    object-fit: cover;
+    width: 100%;
+    border-top-left-radius: calc(0.25rem - 1px);
+    border-top-right-radius: calc(0.25rem - 1px);
+}
+.card-img-placeholder {
+    height: 250px;
+    background-color: #f8f9fa;
+    border-top-left-radius: calc(0.25rem - 1px);
+    border-top-right-radius: calc(0.25rem - 1px);
+}
+.hero-section-bg {
+    background: linear-gradient(rgba(44, 62, 80, 0.7), rgba(44, 62, 80, 0.7)), url('../img/property-hero.svg') no-repeat center center;
+    background-size: cover;
+    min-height: 70vh;
+}
+.property-detail-image {
+    max-height: 420px;
+    object-fit: cover;
+}
